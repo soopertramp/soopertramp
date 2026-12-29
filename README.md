@@ -1,32 +1,62 @@
-# Pradeepchandra Reddy S C
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Data+Science+%26+Machine+Learning+Practitioner;Turning+messy+data+into+clear+decisions;Building+practical+ML+solutions)](https://git.io/typing-svg)
+# <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blobs-wave.gif?1536351075" width="34">  Hey, I'm Pradeepchandra Reddy S C
 
-<p>
-  <a href="https://soopertramp.com/">
-    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Portfolio">
-  </a>
-  <a href="https://www.linkedin.com/in/pradeepchandra-reddy-s-c/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:pradeepchandrareddy95@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-  <a href="https://x.com/soopertramp07">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
-  </a>
-</p>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2200&pause=850&color=38BDF8&center=true&vCenter=true&width=820&lines=Data+Science+%26+Machine+Learning+Practitioner;Turning+Messy+Data+into+Clear+Decisions;Building+Models+that+Create+Real+Impact)](https://git.io/typing-svg)
+
+<a href="https://soopertramp.com/">
+  <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Portfolio">
+</a>
+<a href="https://www.linkedin.com/in/soopertramp/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="mailto:pradeepchandrareddy95@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+<a href="https://x.com/soopertramp07">
+  <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+</a>
+
+</div>
 
 <img src="./Cover.png" alt="Pradeepchandra Reddy S C" width="100%">
 
-## About
+<br>
 
-I build data-driven solutions with a strong foundation in classical machine learning, exploratory analysis, and data preparation. I enjoy the full process: understanding a problem, cleaning and exploring the data, developing a model, and communicating insights clearly.
+## <img src="https://emojis.slackmojis.com/emojis/images/1643514173/1226/rocket.gif?1643514173" width="26"> About Me
 
-- **Focus:** Data Science, Machine Learning, and Applied Analytics
-- **Interests:** Data wrangling, exploratory data analysis, and classical ML
-- **Currently:** Working on ML projects and capstone work
-- **Open to:** Collaborating on practical data science and machine learning projects
+> **I explore, prepare, and model data to uncover insights that drive better decisions.**
+
+I work across the complete data science workflow—from data cleaning and exploratory analysis to building, evaluating, and communicating classical machine learning solutions.
+
+<table>
+  <tr>
+    <td><b>🎯 Focus</b></td>
+    <td>Data Science, Machine Learning & Applied Analytics</td>
+  </tr>
+  <tr>
+    <td><b>🔬 Interests</b></td>
+    <td>Data Wrangling, EDA & Classical Machine Learning</td>
+  </tr>
+  <tr>
+    <td><b>🚀 Building</b></td>
+    <td>End-to-end ML projects and capstone applications</td>
+  </tr>
+  <tr>
+    <td><b>🤝 Open to</b></td>
+    <td>Collaborating on meaningful data science projects</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy">
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+</p>
   
 ## :writing_hand: Check Out My Articles:
   
@@ -51,7 +81,7 @@ I build data-driven solutions with a strong foundation in classical machine lear
 
 ## :phone: Connect with me:
  
-<a href="https://www.linkedin.com/in/pradeepchandra-reddy-s-c/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/b/b1/LinkedIn_Logo_2013_%282%29.svg" alt="pradeepchandra-reddy-s-c LinkedIn" height="50" width="120" /></a> <br>
+<a href="https://www.linkedin.com/in/soopertramp/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/b/b1/LinkedIn_Logo_2013_%282%29.svg" alt="Pradeepchandra Reddy S C LinkedIn" height="50" width="120" /></a> <br>
   <br>
 <a href="https://www.instagram.com/soopertramp07/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png" alt="pradeepchandra-reddy-s-c LinkedIn" height="30" width="30" /></a>  
 </p>
