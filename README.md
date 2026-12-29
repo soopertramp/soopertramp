@@ -1,48 +1,32 @@
-<h1 align="center">
-  
-  **Hello** <img src="https://github.com/soopertramp/soopertramp/blob/main/globe-2.webp" width="34px"> I'm <b>Pradeepchandra Reddy S C<b>
-  <img src="https://media.tenor.com/Wx9IEmZZXSoAAAAi/hi.gif" width="40px" /> <img src="https://gifscenter.com/wp-content/uploads/2017/05/Indian%20Flag%20waving%20animation%20free%20download.gif" width="60px" />
-</h1> 
-  
-<p align="center">
-<a href="https://github.com/soopertramp">
-    <img src="https://readme-typing-svg.demolab.com?font=Consolas&size=24&duration=2000&pause=500&multiline=true&color=000000FF&width=700&height=100&lines=;+%7C Data Science and Machine Learning Practitioner %7C" alt="Typing SVG" />
-  
-  
+# Pradeepchandra Reddy S C
 
- <!--
-<h3 align="center">Data Analyst / Data Scientist / Machine Learning Engineer</h3> -->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Data+Science+%26+Machine+Learning+Practitioner;Turning+messy+data+into+clear+decisions;Building+practical+ML+solutions)](https://git.io/typing-svg)
 
-<p align="left">
-  <img src="https://github.com/soopertramp/soopertramp/blob/main/Cover.png" alt="Background">  
-  
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Pradeepchandra&label=Profile%20views&color=0e75b6&style=flat" alt="Pradeep'sProfileViews">
-  
-<br/> 
-                                         
- 👀 I’m interested in:
- 
-     Data Science and Machine learning, 
-     particulary interested in Data Wrangling (Cleaning the data fascinates me), 
-     Exploratory Data Analysis (Without this how can i Live)
-     and Mostly in the field of Classical Machine Learning (For Now)
-                       
- 🌱 I’m currently learning and Working on:
-     
-     Machine learning Models and Working on some capstone projects.
- 
- 💞️ I’m looking to collaborate on:
- 
-     Any data science and machine learning related projects
+<p>
+  <a href="https://soopertramp.com/">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/pradeepchandra-reddy-s-c/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:pradeepchandrareddy95@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://x.com/soopertramp07">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+  </a>
+</p>
 
- 📫 How to reach me:
+<img src="./Cover.png" alt="Pradeepchandra Reddy S C" width="100%">
 
-     Mail - pradeepchandrareddy95@gmail.com
-     
-     Twitter - @soopertramp07
-  
-     Instagram - @soopertramp07
+## About
+
+I build data-driven solutions with a strong foundation in classical machine learning, exploratory analysis, and data preparation. I enjoy the full process: understanding a problem, cleaning and exploring the data, developing a model, and communicating insights clearly.
+
+- **Focus:** Data Science, Machine Learning, and Applied Analytics
+- **Interests:** Data wrangling, exploratory data analysis, and classical ML
+- **Currently:** Working on ML projects and capstone work
+- **Open to:** Collaborating on practical data science and machine learning projects
   
 ## :writing_hand: Check Out My Articles:
   
