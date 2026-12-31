@@ -1,125 +1,70 @@
 <div align="center">
-
-# Pradeepchandra Reddy S C
-
-### Data science, machine learning & thoughtful problem-solving
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2400&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Curious+about+the+story+behind+the+data;From+data+wrangling+to+machine+learning;Building+practical%2C+end-to-end+projects)](https://git.io/typing-svg)
-
-<a href="https://soopertramp.com/"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Explore my portfolio"></a>
-<a href="https://www.linkedin.com/in/soopertramp/"><img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
-<a href="mailto:pradeepchandrareddy95@gmail.com"><img src="https://img.shields.io/badge/SAY_HELLO-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"></a>
-
+  <img src="./Cover.png" alt="Pradeepchandra Reddy S C — data science and machine learning" width="100%">
+  <h1>Pradeepchandra Reddy S C</h1>
+  <p><strong>Data science · Machine learning · Thoughtful problem-solving</strong></p>
+  <p>Turning raw data into practical insights and end-to-end machine learning projects.</p>
+  <p>
+    <a href="https://soopertramp.com/"><img src="https://img.shields.io/badge/Portfolio-Visit%20my%20work-0F172A?style=for-the-badge&logo=google-chrome&logoColor=38BDF8" alt="Visit my portfolio"></a>
+    <a href="https://www.linkedin.com/in/soopertramp/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"></a>
+    <a href="mailto:pradeepchandrareddy95@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send me an email"></a>
+  </p>
 </div>
 
-<br>
+---
 
-<img src="./Cover.png" alt="Pradeepchandra Reddy S C — data science and machine learning" width="100%">
+## About
 
-<br>
+I enjoy turning raw data into useful insight: cleaning and exploring datasets, asking better questions, and building practical classical machine learning solutions. I value clear thinking, useful outcomes, and work that can be reproduced.
 
-## A little about me
-
-I enjoy turning raw data into useful insight: cleaning and exploring datasets, asking better questions, and building practical classical machine learning solutions.
+## What I focus on
 
 <table>
   <tr>
-    <td width="50%">
-      <strong>01 / WHAT I EXPLORE</strong><br>
-      Data wrangling · Exploratory analysis · Classical ML
-    </td>
-    <td width="50%">
-      <strong>02 / WHAT I'M BUILDING</strong><br>
-      End-to-end machine learning and capstone projects
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <strong>03 / WHAT I VALUE</strong><br>
-      Clear thinking, useful insights, and reproducible work
-    </td>
-    <td width="50%">
-      <strong>04 / LET'S COLLABORATE</strong><br>
-      Open to practical data science and machine learning projects
-    </td>
+    <td width="33%" valign="top"><strong>01 · Explore</strong><br>Data wrangling, exploratory analysis, and finding the story behind a dataset.</td>
+    <td width="33%" valign="top"><strong>02 · Build</strong><br>Classical machine learning and end-to-end capstone projects.</td>
+    <td width="33%" valign="top"><strong>03 · Improve</strong><br>Reproducible workflows, clear communication, and practical results.</td>
   </tr>
 </table>
-  
-## :writing_hand: Check Out My Articles:
-  
-<a href="https://medium.com/@pradeepchandrareddy95" target="blank"><img align="center" src="https://miro.medium.com/max/8976/1*Ra88BZ-CSTovFS2ZSURBgg.png" alt="Medium Logo" height="60" width="180" /> 
-  
-## :globe_with_meridians: Check Out My Portfolio:
 
-<a href="https://soopertramp.com/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Portfolio.hu_full_logo.png" alt="pradeepchandra-reddy-s-c/" height="100" width="180" />
-  
-## :pencil: My Practice:
-  
-<a href="https://github.com/soopertramp/Data-Science-and-Machine-Learning-Practice" target="blank"><img align="center" src="https://bigdataanalyticsnews.com/wp-content/uploads/2020/04/data-science.jpg" alt="pradeepchandra-reddy-s-c/" height="60" width="180" /></a> <a href="https://www.hackerrank.com/soopertramp07?badge=30-days-of-code&stars=5&level=3&hr_r=1&utm_campaign=social-buttons&utm_medium=linkedin&utm_source=badge_share_profile&social=linkedin" target="blank"><img align="center" src="https://cdn-images-1.medium.com/max/2600/1*UGT1Rh9xLww3JeIDR1F0RQ.png" alt="HackerRank" height="100" width="180" /></a>
+## Explore
 
-<h3> ⬆️ It's Currently a Private Repository </h3>  
-  <br>
+| Destination | What you'll find |
+| --- | --- |
+| [Portfolio](https://soopertramp.com/) | A home for my work and projects |
+| [My projects](https://github.com/soopertramp/My-Projects) | Selected personal projects |
+| [Data science & machine learning practice](https://github.com/soopertramp/Data-Science-and-Machine-Learning-Practice) | Practice and learning projects *(currently private)* |
+| [Articles on Medium](https://medium.com/@pradeepchandrareddy95) | Notes and ideas from my learning journey |
 
-## :open_file_folder: My Projects:
+## Toolkit
 
- <br>
-<a href="https://github.com/soopertramp/My-Projects" target="blank"><img align="center" src="http://projects-studio.co.uk/wp-content/uploads/2017/07/THE-PROJECTS-STUDIO-Logo-v1.png" alt="pradeepchandra-reddy-s-c - Projects" height="60" width="120" /></a>
-    <br>
+**Working with:**
 
-## :phone: Connect with me:
- 
-<a href="https://www.linkedin.com/in/soopertramp/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/b/b1/LinkedIn_Logo_2013_%282%29.svg" alt="Pradeepchandra Reddy S C LinkedIn" height="50" width="120" /></a> <br>
-  <br>
-<a href="https://www.instagram.com/soopertramp07/" target="blank"><img align="center" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/2048px-Instagram_logo_2016.svg.png" alt="pradeepchandra-reddy-s-c LinkedIn" height="30" width="30" /></a>  
-</p>
+![Python](https://img.shields.io/badge/Python-14354C?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
+**Currently learning:**
 
-## 🛠 Languages and Tools:
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) 
-![python](https://img.shields.io/badge/python%20-%2314354C.svg?&style=for-the-badge&logo=python&logoColor=white) 
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) 
-![pandas](https://img.shields.io/badge/pandas%20-%23150458.svg?&style=for-the-badge&logo=pandas&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![pycharm](https://img.shields.io/badge/pycharm-%23000000.svg?&style=for-the-badge&logo=pycharm&logoColor=white) 
-![jupyter](https://img.shields.io/badge/Jupyter%20-%23F37626.svg?&style=for-the-badge&logo=Jupyter&logoColor=white) 
-![conda](https://img.shields.io/badge/conda%20-%2342B029.svg?&style=for-the-badge&logo=anaconda&logoColor=white) 
-![git](https://img.shields.io/badge/git%20-%23F05033.svg?&style=for-the-badge&logo=git&logoColor=black) 
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) 
+## A little more
 
-## :book: Learning  
-  
-![aws](https://img.shields.io/badge/AWS%20-%23FF9900.svg?&style=for-the-badge&logo=amazon-aws&logoColor=white) 
-![html](https://img.shields.io/badge/html%20-%23E34F26.svg?&style=for-the-badge&logo=html5&logoColor=white) 
-![javascript](https://img.shields.io/badge/javascript%20-%23323330.svg?&style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
-![css](https://img.shields.io/badge/css%20-%231572B6.svg?&style=for-the-badge&logo=css3&logoColor=white) 
-![docker](https://img.shields.io/badge/docker-%232496ED.svg?&style=for-the-badge&logo=docker&logoColor=white) 
-![latex](https://img.shields.io/badge/latex-000000.svg?&style=for-the-badge&logo=actigraph&logoColor=white)
-![fastapi](https://img.shields.io/badge/fastapi%20-%2313988a.svg?&style=for-the-badge&logo=data:image/svg+xml)   
-  
-  
-##
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=soopertramp&show_icons=true&hide_border=true&theme=transparent" alt="GitHub profile statistics">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=soopertramp&hide_border=true&theme=transparent" alt="GitHub contribution streak">
+</div>
 
-![𝚝𝚛𝚘𝚙𝚑𝚢](https://github-profile-trophy.vercel.app/?username=soopertramp&column=9&margin-w=15&margin-h=15&no-bg=true&no-frame=true&theme=juicyfresh)
-
-<p align="center">
-  
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=soopertramp&theme=dark&hide_border=true"/>
-  
-</p>
-  
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pradeepchandra&label=Profile%20views&color=0e75b6&style=flat" alt="Pradeep's Profile Views"> •  
-  <a href="https://user-badge.committers.top/india_private/soopertramp"><img src="https://user-badge.committers.top/india_private/soopertramp.svg"></a> •
-  <img src="https://img.shields.io/github/followers/soopertramp?label=Followers&style=social" alt="𝙶𝚒𝚝𝙷𝚞𝚋 𝚏𝚘𝚕𝚕𝚘𝚠𝚎𝚛𝚜"> •
-  <img src="https://img.shields.io/github/stars/soopertramp?label=Stars" alt="𝚃𝚘𝚝𝚊𝚕 𝚂𝚝𝚊𝚛"> •
-  <a href="https://github.com/sponsors/soopertramp"><img src="https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86"/></a>
-</p>
-
-
-<!---
-soopertramp/soopertramp is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<div align="center">
+  <a href="https://www.linkedin.com/in/soopertramp/">LinkedIn</a> ·
+  <a href="https://medium.com/@pradeepchandrareddy95">Medium</a> ·
+  <a href="https://www.instagram.com/soopertramp07/">Instagram</a> ·
+  <a href="mailto:pradeepchandrareddy95@gmail.com">Email</a>
+</div>
