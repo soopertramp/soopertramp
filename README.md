@@ -104,7 +104,7 @@ More portfolio case studies are available at [soopertramp.com](https://www.soope
 
 ## Writing and beyond work
 
-I write about SQL and data science on [Medium](https://medium.com/@pradeepchandrareddy95). Beyond work, I share motorcycle rides and travel videos on [YouTube](https://www.youtube.com/@soopertramp) and occasionally post on [Instagram](https://www.instagram.com/soopertramp07/).
+I write about SQL and data science on [Medium](https://medium.com/@pradeepchandrareddy95). Beyond work, I share motorcycle rides and travel videos, including on YouTube, and occasionally post on [Instagram](https://www.instagram.com/soopertramp07/).
 
 ## GitHub statistics
 
@@ -117,7 +117,6 @@ I write about SQL and data science on [Medium](https://medium.com/@pradeepchandr
   <a href="https://www.soopertramp.com/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/soopertramp/">LinkedIn</a> ·
   <a href="https://medium.com/@pradeepchandrareddy95">Medium</a> ·
-  <a href="https://www.youtube.com/@soopertramp">YouTube</a> ·
   <a href="https://www.instagram.com/soopertramp07/">Instagram</a> ·
   <a href="mailto:pradeepchandrareddy95@gmail.com">Email</a>
 </div>
